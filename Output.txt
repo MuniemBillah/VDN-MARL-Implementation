@@ -1,0 +1,37 @@
+ Starting VDN Training for Mobile Edge Computing...
+Number of agents: 3
+Number of users: 4
+State dimension: 7
+Action dimension: 3
+
+Episode 50/500 - Avg Reward: -7969.14, Avg Loss: 15701.0035, Epsilon: 0.778
+Episode 100/500 - Avg Reward: -6847.99, Avg Loss: 96984.4017, Epsilon: 0.606
+Episode 150/500 - Avg Reward: -5542.38, Avg Loss: 228488.7217, Epsilon: 0.471
+Episode 200/500 - Avg Reward: -4563.17, Avg Loss: 366021.9235, Epsilon: 0.367
+Episode 250/500 - Avg Reward: -3765.80, Avg Loss: 436409.0859, Epsilon: 0.286
+Episode 300/500 - Avg Reward: -3121.75, Avg Loss: 483959.1453, Epsilon: 0.222
+Episode 350/500 - Avg Reward: -2807.34, Avg Loss: 496932.5533, Epsilon: 0.173
+Episode 400/500 - Avg Reward: -2613.66, Avg Loss: 432597.8850, Epsilon: 0.135
+Episode 450/500 - Avg Reward: -2746.32, Avg Loss: 347470.2615, Epsilon: 0.105
+Episode 500/500 - Avg Reward: -2193.80, Avg Loss: 341607.2972, Epsilon: 0.082
+
+Training completed!
+
+Evaluating trained agent...
+Evaluation Episode 1: Reward = -1292.17
+Evaluation Episode 2: Reward = -1288.85
+Evaluation Episode 3: Reward = -1300.96
+Evaluation Episode 4: Reward = -1294.64
+Evaluation Episode 5: Reward = -1299.75
+Evaluation Episode 6: Reward = -1294.67
+Evaluation Episode 7: Reward = -1297.92
+Evaluation Episode 8: Reward = -1297.40
+Evaluation Episode 9: Reward = -1294.08
+Evaluation Episode 10: Reward = -1296.36
+
+Average Evaluation Reward: -1295.68
+
+Visualization saved as 'vdn_training_results.png'
+
+Saving trained model...
+Model saved as 'vdn_model.pth'
